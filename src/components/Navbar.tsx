@@ -59,9 +59,9 @@ export default function Navbar() {
             <Link href="/shop" className="p-2 text-white/80 hover:text-white transition-colors hidden sm:block" aria-label="Search">
               <IconSearch />
             </Link>
-            <button className="p-2 text-white/80 hover:text-white transition-colors hidden sm:block" aria-label="Account">
+            <Link href="/account" className="p-2 text-white/80 hover:text-white transition-colors hidden sm:block" aria-label="Account">
               <IconUser />
-            </button>
+            </Link>
             <button onClick={openCart} className="relative p-2 text-white/80 hover:text-white transition-colors" aria-label="Cart">
               <IconBag />
               {totalItems > 0 && (
@@ -87,6 +87,7 @@ export default function Navbar() {
               { href: "/shop?category=tech", label: "Tech" },
               { href: "/shop?category=home", label: "Home" },
               { href: "/shop?category=accessories", label: "Accessories" },
+              { href: "/account", label: "My Account" },
             ].map((item) => (
               <Link
                 key={item.href}
